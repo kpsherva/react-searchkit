@@ -8,6 +8,7 @@
   "files": [
     "dist"
   ],
+  "source": "dist/esm/index.js",
   "scripts": {
     "start": "react-scripts start",
     "build": "rimraf dist && NODE_ENV=production rollup -c",
@@ -27,14 +28,14 @@
     "axios": "^1.7.7",
     "lodash": "^4.17.0",
     "qs": "^6.8.0",
-    "react": "^16.13.0",
-    "react-dom": "^16.13.0",
-    "react-overridable": "^1.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-overridable": "file:/Users/kprzerwa/INVENIO/react-overridable/",
     "react-redux": "^7.2.0",
     "redux": "^4.0.0",
     "redux-thunk": "^2.3.0",
     "semantic-ui-css": "^2.5.0",
-    "semantic-ui-react": "^2.1.0"
+    "semantic-ui-react": "file:/Users/kprzerwa/INVENIO/Semantic-UI-React/"
   },
   "devDependencies": {
     "@babel/cli": "^7.11.0",
@@ -47,14 +48,14 @@
     "cheerio": "1.0.0-rc.3",
     "coveralls": "^3.0.0",
     "enzyme": "^3.10.0",
-    "enzyme-adapter-react-16": "^1.15.0",
+    "@cfaester/enzyme-adapter-react-18": "^0.8.0",
     "expect": "^26.5.0",
     "json": "^10.0.0",
     "lodash": "^4.17.0",
     "qs": "^6.8.0",
-    "react": "^16.13.0",
-    "react-dom": "^16.13.0",
-    "react-overridable": "^1.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-overridable": "file:/Users/kprzerwa/INVENIO/react-overridable/",
     "react-redux": "^7.2.0",
     "react-scripts": "^5.0.0",
     "redux": "^4.0.0",
@@ -67,7 +68,7 @@
     "rollup-plugin-postcss": "^4.0.0",
     "sass": "^1.50.0",
     "semantic-ui-css": "^2.5.0",
-    "semantic-ui-react": "^2.1.0",
+    "semantic-ui-react": "file:/Users/kprzerwa/INVENIO/Semantic-UI-React/",
     "util": "^0.12.5"
   },
   "author": {
